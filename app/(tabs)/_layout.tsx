@@ -3,7 +3,6 @@ import React from 'react';
 import { Image, StyleSheet } from 'react-native';
 
 export default function TabLayout() {
-
   return (
     <Tabs screenOptions={{
       tabBarStyle: {
@@ -38,7 +37,16 @@ export default function TabLayout() {
           tabBarIcon: () => <Image style={s.iconTab} source={require('@/assets/icons8-search.gif')}/>
         }}
       />
+      <Tabs.Screen 
+        name='List' 
+        options={{
+          title: 'List',
+          headerShown: false,
+          tabBarIcon: () => <Image style={s.iconTab} source={require('@/assets/icons8-bullet-list.gif')}/>
+        }} 
+      />
     </Tabs>
+    
   );
 }
 
